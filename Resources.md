@@ -7,3 +7,7 @@ EDA of Instacart dataset:
 
 Deep Learning with Emojis:
 - https://tech.instacart.com/deep-learning-with-emojis-not-math-660ba1ad6cdc
+
+https://www.youtube.com/watch?v=hJ_68fVyTvk&t=7s
+
+https://www.slideshare.net/JeremyStanley4/deep-learning-at-instacart
